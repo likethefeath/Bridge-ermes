@@ -1,0 +1,163 @@
+8180015 M1111111111111111""""""""""""""""
+8180063 E<<<<<<<<<<<<<<<<
+8180186 KK*WY
+8180288 \\\\\\\\\\\\\\\\U[P
+8180448 TauriRemovedProf
+8180848 ''''''''
+8180864 00000000
+8181009 RUN: 
+8181017 PANIC: 
+8181026 crash.logsrc\main.rs
+8181082 !Ciora AG Bridge gagal berjalan.
+8181120 Detail teknis tersimpan di %APPDATA%\Ciora AG Bridge\crash.log
+8181183 Ciora AG Bridge gagal berjalan karena Microsoft Edge WebView2 Runtime tidak ditemukan di komputer ini.
+8181287 Solusi: install WebView2 Runtime dari situs resmi Microsoft (cari: WebView2 Runtime download), lalu jalankan lagi.
+8181403 Detail teknis tersimpan di %APPDATA%\Ciora AG Bridge\crash.log
+8181520 NotPresentNotUnicodeMapAccess::next_value called before next_keyC:\Users\mudri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs
+8181729 invalid channel value `
+8181754 `, expected a string in the `
+8181785 ID` format
+8181796 __app-acl__
+8182336 C:\Users\mudri\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tauri-2.13.0\src\ipc\mod.rs
+8182848 map with a single key
+8182920 string or map
+8183657 missing field `
+8183677 unknown field `
+8183694 `, expected 
+8183709 invalid length 
+8183726 , expected 
+8183740 duplicate field `
+8183762 unknown variant `
+8183781 `, expected 
+8184504 path contains invalid UTF-8 charactersfewer elements in array
+8184584 fewer elements in map
+8185440 an array of length 16
+8185504 followsWindowActiveStateactiveinactive
+8185592 appearanceBasedmediumLightultraDarktitlebarselectionmenupopoversidebarheaderViewsheetwindowBackgroundhudWindowfullScreenUItooltipcontentBackgroundunderWindowBackgroundunderPageBackgroundliquidGlassRegularliquidGlassClearmicamicaDarkmicaLighttabbedtabbedDarktabbedLightbluracrylic
+8186368 data did not match any variant of untagged enum PreventOverflowConfigdisabledsuspendthrottle
+8186512 data did not match any variant of untagged enum InnerColoractioninternally tagged enum OnNewWindowOnNewWindowDenylabelcreateuserAgentdrag-drop-enableddragDropEnabledcentermin-widthminWidthmin-heightminHeightmax-widthmaxWidthmax-heightmaxHeightprevent-overflowpreventOverflowresizablemaximizableminimizableclosabletitlefullscreenfocusfocusabletransparentmaximizedvisibledecorationsalways-on-bottomalwaysOnBottomalways-on-topalwaysOnTopvisible-on-all-workspacesvisibleOnAllWorkspacescontent-protectedcontentProtectedskip-taskbarskipTaskbarwindowClassnameno-redirection-bitmapnoRedirectionBitmapthemetitle-bar-styletitleBarStyletraffic-light-positiontrafficLightPositionhidden-titlehiddenTitleaccept-first-mouseacceptFirstMousetabbing-identifiertabbingIdentifieradditional-browser-argsadditionalBrowserArgsshadowwindow-effectswindowEffectsincognitoparentproxy-urlproxyUrlzoom-hotkeys-enabledzoomHotkeysEnabledbrowser-extensions-enabledbrowserExtensionsEnabledbrowser-accelerator-keysbrowserAcceleratorKeysuse-https-schemeuseHttpsSchemedevtoolsbackground-colorbackgroundColorbackground-throttlingbackgroundThrottlingjavascript-disabledjavascriptDisabledallow-link-previewallowLinkPreviewdisable-input-accessory-viewdisableInputAccessoryViewdisable_input_accessory_viewdata-directorydataDirectorydata-store-identifierdataStoreIdentifierprofile-identifierprofileIdentifierscroll-bar-stylescrollBarStylelimit-navigations-to-app-bound-domainslimitNavigationsToAppBoundDomainsactivity-nameactivityNamecreated-by-activity-namecreatedByActivityNamerequested-by-scene-identifierrequestedBySceneIdentifiergeneral-autofill-enabledgeneralAutofillEnabledon-new-windowonNewWindow
+8189888 defaultfluentOverlay
+8189976 effectsradiuscolorinteractive
+8190448 EastNorthNorthEastNorthWestSouthSouthEastSouthWestWest
+8190632 nonenormalindeterminatepaused
+8190744 typeinternally tagged enum UserAttentionTypeUserAttentionTypeCriticalInformationalposition
+8190984 tauri://localhostPhysicalLogical
+8191048 rgbastruct LogicalSizestruct LogicalSize with 2 elements^
+8191120 struct variant EventTarget::Webview with 1 element
+8191192 struct variant EventTarget::Window with 1 element
+8191264 struct variant EventTarget::WebviewWindow with 1 element 
+8191336 struct variant EventTarget::AnyLabel with 1 element
+8191408 struct PhysicalSizestruct PhysicalSize with 2 elements
+8191480 AddAdvancedBluetoothBookmarksCautionColorPanelColumnViewComputerEnterFullScreenEveryoneExitFullScreenFlowViewFolderFolderBurnableFolderSmartFollowLinkFreestandingFontPanelGoLeftGoRightIChatTheaterIconViewInvalidDataFreestandingLeftFacingTriangleListViewLockLockedLockUnlockedMenuMixedStateMenuOnStateMobileMeMultipleDocumentsNetworkPathPreferencesGeneralQuickLookRefreshFreestandingRefreshRemoveRevealFreestandingRightFacingTriangleShareSlideshowSmartBadgeStatusAvailableStatusNoneStatusPartiallyAvailableStatusUnavailableStopProgressFreestandingStopProgressTrashEmptyTrashFullUserAccountsUserGroupUserGuest
+8192984 variant index 0 <= i < 56
+8193032 connectedsrc\lib.rs
+8193052 device_codeuser_codeverification_uri_complete
+8193098 model 
+8193105 1 tidak tersedia di katalog ciora.id untuk key ini
+8193156 key_idkey_namemodelkey belum dipilihmodel belum dipilihhttps://ciora.idwindow tidak ditemukanpairedactivity_mscde
+8193486 /antigravity.svg
+8193725 Y@NYy
+8193993 F[1U=
+8194073 e	KzcB
+8194466 s#}OS
+8194580 5o<M9
+8194642 "LrVo
+8194822 {B6y3c)
+8194832 %frI{
+8194868 #wHbmd
+8194898 72rGC
+8195432 OjX3Q
+8195465 /assets/index-Cb-H11D-.css
+8195728 &vT^2E
+8195764 q=F ^_
+8195870 x0L%r;
+8196029 	i_71
+8196176 cB=A%+
+8196295 =Anw=w#2S
+8196328 -W@f-
+8196839 /icon.png
+8196887 1iCCPICC Profile
+8196943 "6DTpDQ
+8277193 J-UH]
+8277250 acRT]V9
+8277427 2[>-=7
+8277568 _)mjM
+8277808 'sha256-Kun2JlKkuhQ8b1V47V9fD1SOhBUVR6B40u/bexQErdo='
+8277888 statusget_modelsconnectopen_idesave_selectionset_always_on_topCiora AG Bridge v0.1.7whichonkeyIdkeyNamegenerated tauri context creationunable to create thread with 8MiB stack
+8278088 the generated Tauri `Context` panicked during creation
+8278143 Ciora AG Bridgeid.ciora.agy-bridgehttp://localhost:1420/
+8278256 agy-ciora-bridgecorecore:path:defaultcore:event:defaultcore:window:defaultcore:webview:defaultcore:app:defaultcore:image:defaultcore:resources:defaultcore:menu:defaultcore:tray:defaultallow-tauri-versionallow-identifierallow-bundle-typeallow-register-listenerallow-remove-listenerallow-supports-multiple-windowsallow-default-window-icondefault_window_iconexitallow-fetch-data-store-identifiersfetch_data_store_identifiersallow-fetch-profile-identifiersfetch_profile_identifiersregister_listenerallow-remove-data-storeremove_data_storeallow-remove-profileremove_profileallow-set-app-themeset_app_themeallow-set-dock-visibilityset_dock_visibilitysupports_multiple_windowsversiondeny-bundle-typedeny-default-window-icondeny-fetch-data-store-identifiersdeny-fetch-profile-identifiersdeny-register-listenerdeny-remove-data-storedeny-remove-listenerdeny-remove-profiledeny-set-app-themedeny-set-dock-visibilitydeny-supports-multiple-windowsdeny-tauri-versionemitemit_tolistenunlistenallow-from-bytesnewallow-create-defaultallow-set-as-app-menuallow-set-as-window-menuallow-is-enabledallow-set-enabledallow-set-acceleratorallow-set-as-windows-menu-for-nsappallow-set-as-help-menu-for-nsappallow-is-checkedallow-set-checkedappendgetinsertis_checkedis_enableditemspopupprependremoveremove_atset_acceleratorset_as_app_menuset_as_help_menu_for_nsappset_as_window_menuset_as_windows_menu_for_nsappset_checkedset_enabledset_iconset_texttextdeny-create-defaultdeny-set-acceleratordeny-set-as-app-menudeny-set-as-help-menu-for-nsappdeny-set-as-window-menudeny-set-as-windows-menu-for-nsappdeny-set-checkeddeny-set-enabledallow-resolve-directoryallow-resolve-external-binallow-is-absolutebasenamedirnameextnameis_absolutejoinnormalizeresolveresolve_directoryresolve_external_bindeny-is-absolutedeny-resolve-directorydeny-resolve-external-binallow-remove-by-idallow-set-tooltipallow-set-visibleallow-set-temp-dir-pathallow-set-icon-templatedallow-set-native-iconallow-set-show-menu-on-left-clickallow-set-show-menu-on-right-clickallow-set-icon-as-templateallow-set-icon-with-as-templateset_icon_as_templateset_icon_templatedset_icon_with_as_templateset_show_menu_on_left_clickset_show_menu_on_right_clickset_temp_dir_pathset_titledeny-remove-by-iddeny-set-icon-as-templatedeny-set-icon-templateddeny-set-icon-with-as-templatedeny-set-native-icondeny-set-show-menu-on-left-clickdeny-set-show-menu-on-right-clickdeny-set-temp-dir-pathdeny-set-tooltipdeny-set-visibleallow-get-all-webviewsallow-webview-positionallow-webview-sizeallow-internal-toggle-devtoolsallow-clear-all-browsing-dataclear_all_browsing_dataallow-create-webviewallow-create-webview-windowcreate_webview_windowget_all_webviewsinternal_toggle_devtoolsprintreparentallow-set-webview-auto-resizeset_webview_auto_resizeallow-set-webview-background-colorset_webview_background_colorallow-set-webview-focusset_webview_focusallow-set-webview-positionset_webview_positionallow-set-webview-sizeset_webview_sizeallow-set-webview-zoomset_webview_zoomallow-webview-closewebview_closeallow-webview-hidewebview_hidewebview_positionallow-webview-showwebview_showwebview_sizedeny-clear-all-browsing-datadeny-create-webviewdeny-create-webview-windowdeny-get-all-webviewsdeny-internal-toggle-devtoolsdeny-set-webview-auto-resizedeny-set-webview-background-colordeny-set-webview-focusdeny-set-webview-positiondeny-set-webview-sizedeny-set-webview-zoomdeny-webview-closedeny-webview-hidedeny-webview-positiondeny-webview-showdeny-webview-sizeallow-get-all-windowsallow-scale-factorallow-inner-positionallow-outer-positionallow-inner-sizeallow-outer-sizeallow-is-fullscreenallow-is-minimizedallow-is-maximizedallow-is-focusedallow-is-decoratedallow-is-resizableallow-is-maximizableallow-is-minimizableallow-is-closableallow-is-visibleallow-current-monitorallow-primary-monitorallow-monitor-from-pointallow-available-monitorsallow-cursor-positionallow-is-always-on-topallow-activity-nameallow-scene-identifierallow-internal-toggle-maximizeavailable_monitorscurrent_monitorcursor_positiondestroyhideinner_positioninner_sizeinternal_toggle_maximizeis_always_on_topis_closableis_decoratedis_focusedis_fullscreenis_maximizableis_maximizedis_minimizableis_minimizedis_resizableis_visiblemaximizeminimizemonitor_from_pointouter_positionouter_sizeprimary_monitorallow-request-user-attentionrequest_user_attentionscale_factorscene_identifierallow-set-always-on-bottomset_always_on_bottomallow-set-always-on-topallow-set-background-colorset_background_colorallow-set-badge-countset_badge_countallow-set-badge-labelallow-set-closableset_closableallow-set-content-protectedset_content_protectedallow-set-cursor-grabset_cursor_graballow-set-cursor-iconset_cursor_iconallow-set-cursor-positionset_cursor_positionallow-set-cursor-visibleset_cursor_visibleallow-set-decorationsset_decorationsallow-set-effectsset_effectsset_focusallow-set-focusableset_focusableallow-set-fullscreenset_fullscreenallow-set-fullscreen-on-monitorset_fullscreen_on_monitorallow-set-ignore-cursor-eventsset_ignore_cursor_eventsallow-set-max-sizeset_max_sizeallow-set-maximizableset_maximizableallow-set-min-sizeset_min_sizeallow-set-minimizableset_minimizableallow-set-overlay-iconset_overlay_iconallow-set-positionset_positionallow-set-progress-barset_progress_barallow-set-resizableset_resizableallow-set-shadowset_shadowallow-set-simple-fullscreenset_simple_fullscreenset_sizeallow-set-size-constraintsset_size_constraintsallow-set-skip-taskbarset_skip_taskbarset_themeallow-set-title-bar-styleset_title_bar_styleallow-set-visible-on-all-workspacesset_visible_on_all_workspacesshowallow-start-draggingstart_draggingallow-start-resize-draggingstart_resize_draggingallow-toggle-maximizetoggle_maximizeallow-unmaximizeunmaximizeallow-unminimizeunminimizedeny-activity-namedeny-available-monitorsdeny-current-monitordeny-cursor-positiondeny-get-all-windowsdeny-inner-positiondeny-internal-toggle-maximizedeny-is-always-on-topdeny-is-closabledeny-is-decorateddeny-is-fullscreendeny-is-maximizabledeny-is-maximizeddeny-is-minimizabledeny-is-minimizeddeny-is-resizabledeny-monitor-from-pointdeny-outer-positiondeny-primary-monitordeny-request-user-attentiondeny-scale-factordeny-scene-identifierdeny-set-always-on-bottomdeny-set-always-on-topdeny-set-background-colordeny-set-badge-countdeny-set-badge-labeldeny-set-closabledeny-set-content-protecteddeny-set-cursor-grabdeny-set-cursor-icondeny-set-cursor-positiondeny-set-cursor-visibledeny-set-decorationsdeny-set-effectsdeny-set-focusabledeny-set-fullscreendeny-set-fullscreen-on-monitordeny-set-ignore-cursor-eventsdeny-set-max-sizedeny-set-maximizabledeny-set-min-sizedeny-set-minimizabledeny-set-overlay-icondeny-set-positiondeny-set-progress-bardeny-set-resizabledeny-set-simple-fullscreendeny-set-size-constraintsdeny-set-skip-taskbardeny-set-title-bar-styledeny-set-visible-on-all-workspacesdeny-start-draggingdeny-start-resize-draggingdeny-toggle-maximizeopenerallow-reveal-item-in-dirallow-default-urlsopen_pathopen_urlreveal_item_in_dirdeny-reveal-item-in-dirstorecleardeleteentriesget_storehaskeyslengthloadreloadresetsavesetvaluessrc\bridge\mod.rs
+8285384 	HTTP/1.1 
+8285401 Content-Type: 
+8285429 Transfer-Encoding: chunked
+8285457 x-goog-api-key
+8285496 Content-Length
+8285608 streamGenerateContentgooglecustomok127.0.0.1
+8285680 src\bridge\custom.rs
+8285701 thoughtarguments{}functionCall
+8285760 argscontentparts
+8285800 roleOTHER
+8285840 promptTokenCountprompt_tokens
+8285896 candidatesTokenCountcompletion_tokenstotal_tokensusageMetadataresponse
+8285992 choicestool_callsfunction
+8286072 STOPusagestreamAGY_DEBUG_PAYLOADlast_payload.json
+8286123 /chat/completions
+8286168 Content-Type
+8286181 Bearer 
+8286190 AuthorizationUser-AgentMozilla/5.0 (Windows NT 10.0; Win64; x64)Accept-Encodingidentitytext/event-stream	upstream 
+8286311 upstream: 
+8286323 deltareasoning_contentfinish_reason
+8286359 model 
+8286401 data: 
+8286412 requestcontentsf
+8286429 call_
+8286439 systemInstructionassistantuser
+8286520 functionResponse
+8286584 generationConfigtemperaturemaxOutputTokensmax_tokenstopPtop_ptoolsfunctionDeclarations
+8286696 (no response recorded)
+8286768 parametersinlineDatafileData
+8286849 call_
+8286859 	HTTP/1.1 
+8286876 Content-Type: 
+8286894 Content-Length: 
+8286914 Connection: keep-alive
+8286941 modelshttps://daily-cloudcode-pa.googleapis.com
+8287008 event-streamsrc\bridge\google.rs
+8287072 upstream unreachablereqwest client
+8287136 Cache-Controlno-cacheX-Accel-Bufferingno
+8287240 src\bridge\catalog.rs
+8287262 catalog models
+8287304 agentModelSortsbase object
+8287360 MODEL_PLACEHOLDER_M408MODEL_PLACEHOLDER_M409MODEL_PLACEHOLDER_M410MODEL_PLACEHOLDER_M411MODEL_PLACEHOLDER_M420MODEL_PLACEHOLDER_M421MODEL_PLACEHOLDER_M429MODEL_PLACEHOLDER_M430
+8287688 defaultAgentModelId
+8287736 Gemini 4 ProGemini 4 FlashGemini 3.1 ProGemini 3.1 FlashGemini 3 ProGemini 3 FlashGemini 2.5 ProGemini 2.5 Flash
+8287976 supportsThinkingdevice_idkey tidak ditemukan
+8288042 /api/v1/auth/device/code
+8288067 AGYCioraBridge/0.1.0
+8288092  Windows
+8288101 AGY Ciora Bridge
+8288118 pair code: HTTP 
+8288138 /api/api-keys/
+8288154 /reveal
+8288163 reveal: HTTP 
+8288183 /api/auth/me
+8288196 	me: HTTP 
+8288208 balanceIdr
+8288220 /v1/models
+8288232 models: HTTP 
+8288247 max_output_tokenskeyLast4client_idclient_namedevice_nameplatform
+8288313 /api/api-keys/me
+8288331 keys: HTTP 
+8288344 apiKeys
+8288353 /api/v1/auth/device/token
+8288379 access_tokenLOCALAPPDATAPrograms\Antigravity\Antigravity.exePrograms\antigravity\Antigravity.exe
+8288512 Programs\Antigravity IDE\Antigravity IDE.exePrograms\Antigravity IDE\Antigravity.exe
+8288632 CLOUD_CODE_URLhttp://127.0.0.1:50999Antigravity tidak ditemukan. Pastikan sudah terinstall (folder: %LOCALAPPDATA%\Programs\Antigravity)Antigravity IDE tidak ditemukan. Pastikan sudah terinstall (folder: %LOCALAPPDATA%\Programs\Antigravity IDE)setting tidak berubahjetski.cloudCodeUrlsrc\settings.rs
+8288932 APPDATA
+8288968 Antigravity IDEsettings.jsonAntigravityjson.tmp
+8289040 write settings
+8289080 swap settings
+8289120 belum mulai pairingstruct LogicalPosition with 2 elements
+8289200 struct PhysicalPositionstruct PhysicalPosition with 2 elements
+8289280 AnyAnyLabelAppWebviewWebviewWindow
+8289416 progressstruct ProgressBarState with 2 elements
